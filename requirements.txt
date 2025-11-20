@@ -1,0 +1,5 @@
+fastapi==0.99.1
+uvicorn[standard]==0.22.0
+requests==2.31.0
+# Use a compatible Django 4.2.x series available on PyPI
+Django>=4.2,<5.0
